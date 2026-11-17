@@ -1,0 +1,64 @@
+{
+  "sample_count": 2881,
+  "reference_sample_count": 2881,
+  "correction_events": 4,
+  "error_unit": "SOC percentage points (pp); not relative percent",
+  "metrics": {
+    "coulomb": {
+      "rmse_pp": 13.081191114522747,
+      "mae_pp": 13.066524391724593,
+      "max_absolute_error_pp": 14.130147530947006,
+      "final_reference_error_pp": 14.130147530947006
+    },
+    "corrected": {
+      "rmse_pp": 1.9306817816510518,
+      "mae_pp": 1.3102084183945484,
+      "max_absolute_error_pp": 12.021150776466683,
+      "final_reference_error_pp": 0.3812839227754523
+    }
+  },
+  "schema_version": 1,
+  "data_kind": "synthetic_demo",
+  "configuration": {
+    "capacity_ah": 30.0,
+    "sample_interval_s": 10.0,
+    "duration_h": 8.0,
+    "true_initial_soc_pct": 85.0,
+    "estimate_initial_soc_pct": 97.0,
+    "current_bias_a": 0.08,
+    "current_noise_std_a": 0.04,
+    "voltage_noise_std_v": 0.0015,
+    "internal_resistance_ohm": 0.012,
+    "rest_current_threshold_a": 0.3,
+    "rest_min_s": 300.0,
+    "rest_correction_gain": 0.8,
+    "random_seed": 42
+  },
+  "ocv_model": "piecewise linear synthetic LFP-like OCV; generation and correction share the same model",
+  "ocv_points_soc_pct_voltage_v": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      10.0,
+      3.22
+    ],
+    [
+      20.0,
+      3.27
+    ],
+    [
+      80.0,
+      3.32
+    ],
+    [
+      90.0,
+      3.38
+    ],
+    [
+      100.0,
+      3.5
+    ]
+  ]
+}

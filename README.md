@@ -73,3 +73,9 @@ OCV 보정 방식은 동일한 전류 적산에 다음 규칙을 추가합니다
 테스트는 알려진 전류 적산, 바이어스 누적, OCV 보간 역관계, 휴지 지속시간과 1회 보정, 기준 라벨의 추정 비사용, 기준 없는 평가, 난수 재현성, 기본 시나리오, 잘못된 입력을 확인합니다.
 
 직접 구현한 부분은 시나리오 생성·수치 적분·휴지 판정·OCV 보간·오차 평가·CSV 입출력·HTML/SVG 보고서입니다. 단일 온도·정격 용량 모델이며 EKF, 전기화학 모델, 실시간 BMS 연동과 실제 센서 교정은 후속 확장 대상입니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/battery-soc-estimation/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/battery-soc-estimation/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `battery-soc-estimation-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.
